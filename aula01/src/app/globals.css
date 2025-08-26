@@ -1,0 +1,270 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+
+.borda {
+
+    background-color: black;
+
+    color: white;
+
+    padding: 20px;
+
+
+
+    ul {
+
+        display: flex;
+
+        justify-content: space-around;
+
+    }
+
+}
+
+
+
+.oqeuf {
+
+    margin-left: 44%;
+
+
+
+    ultimo {
+
+        justify-content: center;
+
+    }
+
+}
+
+
+
+.titulo {
+
+    margin-left: 43%;
+
+}
+
+
+
+
+
+
+
+.bordass {
+
+    display: flex;
+
+    flex-direction: row;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    background-color: black;
+
+    color: white;
+
+    padding: 20px;
+
+
+
+    h1 {
+
+        margin-left: 42%;
+
+        font-size: 30px;
+
+    }
+
+    ul {
+
+        padding-block: 10px;
+
+        gap: 20px;
+
+    }
+
+}
+
+
+
+.titulo {
+
+    margin-left: 43%;
+
+    padding-top: 20px;
+
+}
+
+
+
+.historia {
+
+    margin-left: 38%;
+
+    padding-top: 30px;
+
+    h3 {
+
+        margin-left: 10%;
+
+    }
+
+    img{
+        width: 300px;
+        
+    }
+
+}
+
+.historiacoringao{
+    margin-left: 20%;
+}
+
+
+
+.mundiais {
+
+    margin-left: 30%;
+
+    img {
+
+        width: 600px;
+
+    }
+
+    h3 {
+
+        margin-left: 6%;
+
+
+
+    }
+
+}
+
+
+
+.neoquimica {
+
+    margin-left: 30%;
+
+    img {
+
+        width: 600px;
+
+    }
+
+
+
+
+
+
+
+    h3 {
+
+        margin-left: 11%;
+
+    }
+
+}
+
+
+
+.opcoes {
+
+    color: white;
+
+    display: flex;
+
+    justify-content: end;
+
+    text-wrap: 20px;
+
+
+
+}
+
+.camisas {
+
+    padding-top: 50px;
+
+    display: flex;
+
+    gap: 40px;
+
+    margin-left: 145px;
+
+
+
+    img {
+
+        width: 400px;
+
+    }
+
+}
+
+.camisass {
+
+    padding-top: 50px;
+
+    display: flex;
+
+    gap: 40px;
+
+    margin-left: 125px;
+
+
+
+    img {
+
+        width: 400px;
+
+    }
+
+}
+
+.tituloo{
+    margin-left: 34%;
+    padding-top: 40px;
+}
+
+.ultimosjgs{
+    margin-left: 20%;
+}
+
+.tituloh{
+    margin-left: 44%;
+    padding-top: 30px;
+}
+
+
+
+
